@@ -1,0 +1,155 @@
+about:
+  description: "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely."
+  license: AGPL-3.0
+  homepage: https://cloudcli.ai
+  head: 64d2c97
+  archived: false
+  latestVersion: "v1.37.11"
+  latestRelease: "v1.37.11"
+  latestPrerelease: "cloudcli-local-server-v1.37.9"
+  collectedAt: 2026-12-02T22:58:09Z
+timeline:
+  created: 2025-06-25
+  lastCommit: 2026-12-01
+  lastVersion: 2026-11-27
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-11-16
+popularity:
+  star: 14881
+  watcher: 40
+  fork: 2185
+  release: 100
+  contributor: 131
+  pullRequest: 1136
+  issue: 700
+language:
+  TypeScript: 7342867
+  JavaScript: 206440
+  CSS: 40408
+  HTML: 40399
+  Dockerfile: 1338
+  Shell: 1039
+totalBytes: 7632491
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 6
+    mergedPR: 43
+    openPR: 62
+    closedIssue: 28
+    openIssue: 28
+    commit: 47
+  last60d:
+    since: 2026-10-03
+    release: 10
+    mergedPR: 84
+    openPR: 135
+    closedIssue: 57
+    openIssue: 68
+    commit: 107
+  last90d:
+    since: 2026-09-03
+    release: 11
+    mergedPR: 134
+    openPR: 209
+    closedIssue: 93
+    openIssue: 96
+    commit: 162
+  last180d:
+    since: 2026-06-05
+    release: 32
+    mergedPR: 199
+    openPR: 259
+    closedIssue: 207
+    openIssue: 151
+    commit: 258
+  last360d:
+    since: 2025-12-07
+    release: 74
+    mergedPR: 337
+    openPR: 261
+    closedIssue: 419
+    openIssue: 170
+    commit: 579
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 384
+    openPR: 261
+    closedIssue: 528
+    openIssue: 172
+    commit: 944
+total:
+  release: 100
+  mergedPR: 386
+  openPR: 261
+  closedIssue: 528
+  openIssue: 172
+  commit: 944
+---
+path: /home/runner/.x-repo/github.com/siteboon/claudecodeui
+collectedAt: 2026-12-02T22:58:12Z
+loc:
+  TypeScript:
+    code: 103287
+    comments: 15855
+    blanks: 15074
+    files: 587
+  Json:
+    code: 59154
+    comments: 0
+    blanks: 0
+    files: 120
+  Tsx:
+    code: 50373
+    comments: 3655
+    blanks: 6080
+    files: 372
+  JavaScript:
+    code: 5309
+    comments: 169
+    blanks: 532
+    files: 28
+  Css:
+    code: 1470
+    comments: 100
+    blanks: 265
+    files: 2
+  Html:
+    code: 514
+    comments: 12
+    blanks: 50
+    files: 4
+  Svg:
+    code: 123
+    comments: 21
+    blanks: 10
+    files: 16
+  Bitbake:
+    code: 92
+    comments: 95
+    blanks: 31
+    files: 1
+  Dockerfile:
+    code: 34
+    comments: 0
+    blanks: 6
+    files: 2
+  Sh:
+    code: 19
+    comments: 9
+    blanks: 5
+    files: 3
+  Markdown:
+    code: 0
+    comments: 6204
+    blanks: 1918
+    files: 25
+total:
+  code: 220964
+  comments: 26132
+  blanks: 24044
+  files: 1160
+---
+
+---

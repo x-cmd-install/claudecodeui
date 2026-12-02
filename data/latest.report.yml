@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.37.11"
   latestRelease: "v1.37.11"
   latestPrerelease: "cloudcli-local-server-v1.37.9"
-  collectedAt: 2026-12-01T16:29:58Z
+  collectedAt: 2026-12-02T22:58:09Z
 timeline:
   created: 2025-06-25
   lastCommit: 2026-12-01
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-27
   lastPrerelease: 2026-11-16
 popularity:
-  star: 14871
+  star: 14881
   watcher: 40
-  fork: 2179
+  fork: 2185
   release: 100
   contributor: 131
-  pullRequest: 1128
-  issue: 697
+  pullRequest: 1136
+  issue: 700
 language:
   TypeScript: 7342867
   JavaScript: 206440
@@ -32,63 +32,63 @@ language:
 totalBytes: 7632491
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 6
-    mergedPR: 44
-    openPR: 59
-    closedIssue: 29
-    openIssue: 26
+    mergedPR: 43
+    openPR: 62
+    closedIssue: 28
+    openIssue: 28
     commit: 47
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 10
-    mergedPR: 85
-    openPR: 132
-    closedIssue: 59
-    openIssue: 66
+    mergedPR: 84
+    openPR: 135
+    closedIssue: 57
+    openIssue: 68
     commit: 107
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 11
     mergedPR: 134
-    openPR: 204
+    openPR: 209
     closedIssue: 93
-    openIssue: 93
+    openIssue: 96
     commit: 162
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 32
-    mergedPR: 206
-    openPR: 253
+    mergedPR: 199
+    openPR: 259
     closedIssue: 207
-    openIssue: 148
+    openIssue: 151
     commit: 258
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 74
-    mergedPR: 338
-    openPR: 255
+    mergedPR: 337
+    openPR: 261
     closedIssue: 419
-    openIssue: 167
+    openIssue: 170
     commit: 579
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
     mergedPR: 384
-    openPR: 255
+    openPR: 261
     closedIssue: 528
-    openIssue: 169
+    openIssue: 172
     commit: 944
 total:
   release: 100
   mergedPR: 386
-  openPR: 255
+  openPR: 261
   closedIssue: 528
-  openIssue: 169
+  openIssue: 172
   commit: 944
 ---
 path: /home/runner/.x-repo/github.com/siteboon/claudecodeui
-collectedAt: 2026-12-01T16:30:02Z
+collectedAt: 2026-12-02T22:58:12Z
 loc:
   TypeScript:
     code: 103287
