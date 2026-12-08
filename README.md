@@ -32,27 +32,27 @@ Total: **222,189** lines of code across **1113** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.37.11` (2026-11-27)
-- **Last commit**: 2026-12-04
+- **Latest**: `v1.37.12` (2026-12-07)
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 14,923 · **Forks**: 2,192 · **Open issues**: 709 · **Contributors**: 130
+- **Stars**: 14,944 · **Forks**: 2,204 · **Open issues**: 713 · **Contributors**: 130
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 392 · **Open PRs**: 279 · **Closed issues**: 531 · **Open issues**: 178 · **Commits**: 952
+- **Releases**: 101 · **Merged PRs**: 392 · **Open PRs**: 283 · **Closed issues**: 532 · **Open issues**: 181 · **Commits**: 953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 44 | 68 | 23 | 28 | 55 |
-| last60d | 2026-10-07 | 10 | 87 | 142 | 56 | 74 | 115 |
-| 90d | 2026-09-07 | 11 | 135 | 219 | 91 | 97 | 170 |
-| last180d | 2026-06-09 | 30 | 197 | 277 | 206 | 157 | 266 |
-| 360d | 2025-12-11 | 74 | 342 | 279 | 421 | 176 | 587 |
-| last720d | 2024-12-16 | 100 | 390 | 279 | 531 | 178 | 952 |
+| 30d | 2026-11-08 | 6 | 37 | 70 | 23 | 29 | 39 |
+| last60d | 2026-10-09 | 11 | 86 | 141 | 57 | 76 | 101 |
+| 90d | 2026-09-09 | 11 | 130 | 221 | 85 | 99 | 152 |
+| last180d | 2026-06-11 | 29 | 194 | 281 | 206 | 160 | 235 |
+| 360d | 2025-12-13 | 75 | 342 | 283 | 422 | 179 | 585 |
+| last720d | 2024-12-18 | 100 | 390 | 283 | 532 | 181 | 953 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for claudecodeui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:36Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:09:48Z._
