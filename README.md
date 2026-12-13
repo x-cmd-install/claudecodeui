@@ -37,22 +37,22 @@ Total: **228,066** lines of code across **1129** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 14,990 · **Forks**: 2,227 · **Open issues**: 721 · **Contributors**: 134
+- **Stars**: 14,999 · **Forks**: 2,231 · **Open issues**: 722 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 400 · **Open PRs**: 295 · **Closed issues**: 535 · **Open issues**: 186 · **Commits**: 962
+- **Releases**: 102 · **Merged PRs**: 400 · **Open PRs**: 297 · **Closed issues**: 535 · **Open issues**: 187 · **Commits**: 962
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 7 | 41 | 80 | 21 | 31 | 48 |
-| last60d | 2026-10-13 | 11 | 89 | 139 | 55 | 72 | 110 |
-| 90d | 2026-09-13 | 12 | 135 | 228 | 84 | 102 | 161 |
-| last180d | 2026-06-15 | 30 | 202 | 292 | 204 | 163 | 244 |
-| 360d | 2025-12-17 | 76 | 350 | 295 | 422 | 184 | 594 |
-| last720d | 2024-12-22 | 100 | 398 | 295 | 535 | 186 | 962 |
+| 30d | 2026-11-13 | 7 | 39 | 82 | 20 | 32 | 36 |
+| last60d | 2026-10-14 | 11 | 89 | 141 | 55 | 71 | 97 |
+| 90d | 2026-09-14 | 12 | 135 | 230 | 83 | 102 | 145 |
+| last180d | 2026-06-16 | 30 | 200 | 294 | 202 | 163 | 234 |
+| 360d | 2025-12-18 | 76 | 350 | 297 | 421 | 185 | 594 |
+| last720d | 2024-12-23 | 100 | 398 | 297 | 535 | 187 | 962 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for claudecodeui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:10:57Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:16:43Z._
