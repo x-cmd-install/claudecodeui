@@ -14,14 +14,14 @@ x install claudecodeui
 
 ## Code insight
 
-Total: **231,006** lines of code across **1146** files in the top 5 languages.
+Total: **231,699** lines of code across **1152** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 108,342 | 16,639 | 15,752 | 604 |
+| TypeScript | 108,574 | 16,759 | 15,806 | 607 |
 | Json | 61,487 | 0 | 0 | 122 |
-| Tsx | 52,686 | 3,970 | 6,441 | 384 |
-| JavaScript | 6,207 | 225 | 643 | 34 |
+| Tsx | 53,139 | 4,032 | 6,539 | 387 |
+| JavaScript | 6,215 | 233 | 644 | 34 |
 | Css | 1,502 | 105 | 272 | 2 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **231,006** lines of code across **1146** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.37.13` (2026-12-10)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 15,042 · **Forks**: 2,238 · **Open issues**: 729 · **Contributors**: 134
+- **Stars**: 15,049 · **Forks**: 2,242 · **Open issues**: 729 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 404 · **Open PRs**: 315 · **Closed issues**: 539 · **Open issues**: 190 · **Commits**: 966
+- **Releases**: 102 · **Merged PRs**: 408 · **Open PRs**: 311 · **Closed issues**: 541 · **Open issues**: 188 · **Commits**: 970
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 41 | 98 | 18 | 38 | 40 |
-| last60d | 2026-10-18 | 10 | 86 | 152 | 51 | 74 | 101 |
-| 90d | 2026-09-18 | 12 | 133 | 244 | 77 | 107 | 149 |
-| last180d | 2026-06-20 | 29 | 199 | 312 | 196 | 166 | 238 |
-| 360d | 2025-12-22 | 76 | 354 | 315 | 424 | 188 | 598 |
-| last720d | 2024-12-27 | 100 | 402 | 315 | 539 | 190 | 966 |
+| 30d | 2026-11-18 | 4 | 40 | 93 | 17 | 36 | 44 |
+| last60d | 2026-10-19 | 10 | 88 | 145 | 49 | 72 | 105 |
+| 90d | 2026-09-19 | 12 | 137 | 239 | 78 | 105 | 153 |
+| last180d | 2026-06-21 | 29 | 203 | 308 | 196 | 164 | 242 |
+| 360d | 2025-12-23 | 76 | 358 | 311 | 425 | 186 | 602 |
+| last720d | 2024-12-28 | 100 | 406 | 311 | 541 | 188 | 970 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for claudecodeui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:33:10Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:09:40Z._
